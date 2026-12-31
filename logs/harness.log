@@ -1,0 +1,33 @@
+case tes-to-tec PASS tesSUCCESS invariant failure becomes tecINVARIANT_FAILED
+case tec-to-tef PASS second invariant failure escalates tec to tef
+case tef-stays-tef PASS tef invariant failure stays tef
+case other-tec-to-tec PASS other tec result becomes tecINVARIANT_FAILED
+case tec-fee-claimed PASS tec consequence claims fee
+case tec-seq-consumed PASS tec consequence consumes sequence
+case tec-included PASS tec consequence included in ledger
+case tef-no-fee PASS tef consequence does not claim fee
+case tef-no-seq PASS tef consequence does not consume sequence
+case tef-not-included PASS tef consequence NOT included in ledger
+case tes-all PASS tes success fee seq inclusion all true
+case tem-none PASS tem malformed none claimed
+case two-stage-escalation PASS two-stage tes tec tef escalation
+case three-stage-stable PASS escalation stable at tef
+case all-finalizers-run PASS all 4 finalizers evaluated without short-circuit model
+case failed-count PASS 2 of 4 finalizers failed
+case exception-same-mapping PASS exception path uses same failInvariantCheck mapping
+case assert-input-classes PASS checkInvariants asserts tes or tec claim input
+case fee-only-retry PASS fee-only retry is tec stage before tef
+case balance-delta-tec PASS model tec fee 10 reduces balance 1000 to 990
+case balance-delta-tef PASS model tef fee 0 leaves balance 1000
+case seq-next-tec PASS model tec sequence 5 next is 6
+case seq-next-tef PASS model tef sequence 5 unchanged
+case inclusion-count PASS 3 of 6 table rows included in ledger
+case fee-claim-count PASS 3 of 6 table rows claim fee
+case class-prefix-tec PASS tec prefix class
+case class-prefix-tef PASS tef prefix class
+case decision-rows PASS decision table has 6 rows
+case no-partial-consequence PASS consequences are all-or-none in model table
+case escalation-monotonic PASS escalation monotonic tes tec tef
+cases=30 passed=30 failed=0
+results_sha256=a7127667ea181853a1f925777fd56883bbf1be09a5c41cd5647d187e97bf8bd4
+HARNESS OK
